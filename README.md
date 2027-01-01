@@ -35,3 +35,29 @@ Learning how to validate data in Python, in three steps.
 ## Setup
 
     pip install "pydantic[email]"
+
+
+
+## Day 4: Containerization with Docker
+
+Learning the basics of packaging an app so it runs the same way on different machines.
+
+## Key concepts
+
+- **Dockerfile:** instructions for building an image
+- **Image:** a package containing the app and its dependencies
+- **Container:** a running copy of an image
+- **Port mapping:** connects a port on your computer to one inside the container
+
+## Basic commands
+
+    docker build -t my-app .            # build an image
+    docker run -p 8000:8000 my-app      # run a container
+    docker ps                           # list running containers
+    docker stop <container-id>          # stop a container
+
+The build command needs a `Dockerfile` in the current folder.
+
+## Next
+
+SQL basics with PostgreSQL.
